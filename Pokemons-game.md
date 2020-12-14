@@ -29,7 +29,10 @@ all agents start with speed of 1, and get as much as speed 5.
 ![WhatsApp Image 2020-12-14 at 18 22 37](https://user-images.githubusercontent.com/73074680/102109393-a9a42980-3e3c-11eb-92d4-3db4f89f9a60.png)
 
 
+
+
 #purpose 
 The purpose of the "pokemons game" it to try and catch as many pokemon as u can in the limited time u get for every level.
-Each pokemon the agents eat granted him a amount of the pokemon value and a better score to a sum amount for all the agents has eaten.
+Each pokemon the agents catch granted him an amount equals to the pokemon value and a better score to a sum amount for all the agents has catches.
 The algorithm work by calculate the 2 pokemons with the most value, and between them calculate the shortest path to them with dijkstra algorithm and return the pokemon with less way to travel to him.
+
