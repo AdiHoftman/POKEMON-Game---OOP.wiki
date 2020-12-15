@@ -18,7 +18,7 @@ The edges have a weight.
 # What is the "Pokemons Game"?
 
 This is a game that uses the graph interface we built in the first part of the exercise.
-There are agents and there are pokemons that the Agents need to catch, the pokemons located on the edges of the graph so each of them has its own numerical value, the agents go over the edges on the graph and catch the pokemons as fast as they can before the time run out.
+There are agents and there are pokemons that the Agents need to catch, the pokemons are located on the edges of the graph so each of them has its own numerical value, the agents go over the edges on the graph and catch the pokemons as fast as they can before the time run out.
 The game has 24 levels, each one has a unique graph or different number for the agents or the pokemons. (for example level 0 has 1 pokemon and 1 agent,
 level 11 has 6 pokemons and 3 agents.) after an agent catch a pokemon there is a new pokemon on a random location over the graph.
 After an agents catch an amount of pokemon he can travel faster over the map,
