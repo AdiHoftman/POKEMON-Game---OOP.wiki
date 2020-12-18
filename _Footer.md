@@ -1,0 +1,1 @@
+here we go and learn about the pokemon game, which in the end of it you can download this repository and try to make it even better!
