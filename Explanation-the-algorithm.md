@@ -1,0 +1,1 @@
+### Explanation about the smart algorithm to collect
