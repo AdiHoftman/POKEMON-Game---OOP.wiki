@@ -2,6 +2,30 @@
 
 **in this repository i used this algorithm to check which pokemon sholud the agent go:**
 
+What i was intented to do is to think what will give me more points at the same time,
+my algorithm is based on calculate the ratio of a pokemon's value per the length of the way to that pokemon.
+so higher value with less way mean that the agent can collect more an more credit towards the game.
+each pokemon the agent eat gives him more points and more important it gives him more speed,
+so if you catch more at the begining of the game, you will get faster and faster towards the latest stage of the game.
+
+At first we located every agent near the pokemons with most value, by doing it in the init of the game,  
+
+  for(CL_Pokemon poke : Pokemon_List){
+**//check the most value pokemon**
+                    if (poke.getValue() > b) {
+                        b = poke.getValue();
+                        k = poke;
+                    }
+                }
+**//locate the agent near that pokemon.**
+                int nn = k.get_edge().getDest();
+                if (k.getType() < 0) {
+                    nn = k.get_edge().getSrc();
+                }
+                game.addAgent(nn);
+                cl_fs.remove(k);
+            }
+
    private static CL_Pokemon WhichPokeToGo2(List<CL_Pokemon> ffs,  directed_weighted_graph gg, int src) {
 
 **// calculate the ratio between the pokemons value to the length of the way the agent must go to him**
