@@ -4,7 +4,7 @@
 
 private static CL_Pokemon WhichPokeToGo2(List<CL_Pokemon> ffs,  directed_weighted_graph gg, int src) {
 
-** // calculate the ratio between the pokemons value to the length of the way the agent must go to him \\**
+**// calculate the ratio between the pokemons value to the length of the way the agent must go to him \\**
 
 way = poke.getValue()*100 / ga.shortestPathDist(src, poke.get_edge().getDest()); 
 
