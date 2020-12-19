@@ -31,15 +31,21 @@ remmember poke1 as poke;
 
     int way = poke.get_edge().getDest();
 
-    List<node_data> longWay = ga.shortestPath(ag.getSrcNode(), way); **//using dijkstra algorithm to calculate weighted graph**
+**//using dijkstra algorithm to calculate weighted graph**
+
+    List<node_data> longWay = ga.shortestPath(ag.getSrcNode(), way); 
 
     if (longWay.size() > counter) {
 
-    a = longWay.get(counter).getKey(); **// get the next node of the list towards the destination**
+    a = longWay.get(counter).getKey(); 
+
+**// get the next node of the list towards the destination**
 
     else {
           
-   ag.setNextNode(poke.get_edge().getSrc()); **//if the agent came from the wrong end of an edge to eat the pokemon, go to the source of that edge**
+**//if the agent came from the wrong end of an edge to eat the pokemon, go to the source of that edge**
+
+   ag.setNextNode(poke.get_edge().getSrc()); 
           
   return poke.get_edge().getSrc();
         }
