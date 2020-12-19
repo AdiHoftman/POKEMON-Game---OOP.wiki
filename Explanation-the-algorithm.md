@@ -8,7 +8,7 @@ so higher value with less way mean that the agent can collect more an more credi
 each pokemon the agent eat gives him more points and more important it gives him more speed,
 so if you catch more at the begining of the game, you will get faster and faster towards the latest stage of the game.
 
-At first we located every agent near the pokemons with most value, by doing it in the init of the game,  
+# At first we located every agent near the pokemons with most value, by doing it in the init of the game,  
 
 
   for(CL_Pokemon poke : Pokemon_List){
@@ -32,6 +32,7 @@ At first we located every agent near the pokemons with most value, by doing it i
                 Pokemon_List.remove(k);
 
             }
+# which pokemon the agent should go, based on ratio of (value / way) 
 
    private static CL_Pokemon WhichPokeToGo2(List<CL_Pokemon> ffs,  directed_weighted_graph gg, int src) {
 
