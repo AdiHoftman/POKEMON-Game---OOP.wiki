@@ -9,8 +9,10 @@ The edges have a weight.
 
 ![](https://i0.wp.com/algorithms.tutorialhorizon.com/files/2018/03/Weighted-Graph.png?ssl=1)
 
-**METHODS**
+**METHODS:**
+
 **NodeData:**
+
 This class represents the set of operations applicable on a node (vertex) in an (undirectional) weighted graph.
 
 NodeData objects:
