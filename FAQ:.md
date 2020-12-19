@@ -1,10 +1,16 @@
-how do i use this repository?
+How do i use this repository?
 
-answer : just clone this repository to your PC and open the **Ex2.jar**.
+answer : Just clone this repository to your PC and open the **Ex2.jar**.
 
 *********************
 
-what to do to try and make the game better?
+What to do to try and make the game better?
 
-answer : you can try to think and write even better algorithm that get more pokemon in the same amount of time, which will get you more credit and score.
+answer : You can try to think and write even better algorithm that get more pokemon in the same amount of time, which will get you more credit and score.
 
+
+********************
+
+What will happen to me if i start the game?
+
+answer : You will get addict, so the aouthor advice is to not play this more than 3 hours per day 👯 
