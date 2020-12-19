@@ -23,6 +23,7 @@ remmember poke1 as poke;
 } // close for
 return poke;  }
 
+*****************************
 
 ## Explanation about what road should the agent go:
 
@@ -30,32 +31,15 @@ private static int goToPokemon(CL_Pokemon poke, directed_weighted_graph gg, int 
 
 int way = poke.get_edge().getDest();
 
-List<node_data> longWay = ga.shortestPath(ag.getSrcNode(), way);
-
-if(ag.getSpeed()< 2.2 ){dt=130;}
-        else if (ag.getSpeed() > 4.2 && longWay.size() <=2){dt=50;}
-        else if(longWay.size() <=2){dt=85;}
-        else{dt=102;}
+List<node_data> longWay = ga.shortestPath(ag.getSrcNode(), way); **//using dijkstra algorithm to calculate weighted graph**
 
         if (longWay.size() > counter) {
 
-a = longWay.get(counter).getKey();
+a = longWay.get(counter).getKey(); **// get the next node of the list towards the destination**
 
-ag.set_curr_fruit(poke);
-
-ag.setNextNode(a);
-
-if (gg.getE(ag.getSrcNode()).contains(a)) {
-
-longWay = ga.shortestPath(ag.getSrcNode(), way);
-
-a = longWay.get(0).getKey();}
-
-            return a;
-        } 
 else {
           
-  ag.setNextNode(poke.get_edge().getSrc());
+  ag.setNextNode(poke.get_edge().getSrc()); **//if the agent came from the wrong end of an edge to eat the pokemon, go to the source of that edge**
           
   return poke.get_edge().getSrc();
         }
