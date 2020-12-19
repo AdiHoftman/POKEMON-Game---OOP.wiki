@@ -1,8 +1,8 @@
-1.[What is the "Pokemons Game"?](https://github.com/AdiHoftman/Ex2--OOP/wiki/What-is-a-directed-weighted-graph%3F/_edit#what-is-the-pokemons-game)
+[1. What is the "Pokemons Game"?](https://github.com/AdiHoftman/Ex2--OOP/wiki/What-is-a-directed-weighted-graph%3F/_edit#what-is-the-pokemons-game)
 
-2.[What is the purpose of the "Pokemons Game"?](https://github.com/AdiHoftman/Ex2--OOP/wiki/What-is-a-directed-weighted-graph%3F/_edit#purpose)
+[2. What is the purpose of the "Pokemons Game"?](https://github.com/AdiHoftman/Ex2--OOP/wiki/What-is-a-directed-weighted-graph%3F/_edit#purpose)
 
-3.[Purpose](https://github.com/AdiHoftman/Ex2--OOP/wiki/Pokemons-game#purpose)
+[3. Purpose](https://github.com/AdiHoftman/Ex2--OOP/wiki/Pokemons-game#purpose)
 
 
 # What is the "Pokemons Game"?
