@@ -14,18 +14,28 @@ At first we located every agent near the pokemons with most value, by doing it i
   for(CL_Pokemon poke : Pokemon_List){
 
 **//check the most value pokemon**
+
                     if (poke.getValue() > b) {
+
                         b = poke.getValue();
+
                         k = poke;
                     }
                 }
+
 **//locate the agent near that pokemon.**
+
                 int nn = k.get_edge().getDest();
+
                 if (k.getType() < 0) {
+
                     nn = k.get_edge().getSrc();
                 }
+
                 game.addAgent(nn);
+
                 cl_fs.remove(k);
+
             }
 
    private static CL_Pokemon WhichPokeToGo2(List<CL_Pokemon> ffs,  directed_weighted_graph gg, int src) {
