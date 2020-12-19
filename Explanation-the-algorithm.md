@@ -2,7 +2,7 @@
 
 **in this repository i used this algorithm to check which pokemon sholud the agent go:**
 
-private static CL_Pokemon WhichPokeToGo2(List<CL_Pokemon> ffs,  directed_weighted_graph gg, int src) {
+   private static CL_Pokemon WhichPokeToGo2(List<CL_Pokemon> ffs,  directed_weighted_graph gg, int src) {
 
 **// calculate the ratio between the pokemons value to the length of the way the agent must go to him**
 
@@ -20,26 +20,26 @@ way = poke.getValue()*100 / ga.shortestPathDist(src, poke.get_edge().getDest());
 remmember poke1 as poke;
 
     }//close if
-     } // close for
-     return poke;  }
+    } // close for
+    return poke;  }
 
 *****************************
 
 ## Explanation about what road should the agent go:
 
-private static int goToPokemon(CL_Pokemon poke, directed_weighted_graph gg, int counter, CL_Agent ag) {
+    private static int goToPokemon(CL_Pokemon poke, directed_weighted_graph gg, int counter, CL_Agent ag) {
 
-int way = poke.get_edge().getDest();
+    int way = poke.get_edge().getDest();
 
-List<node_data> longWay = ga.shortestPath(ag.getSrcNode(), way); **//using dijkstra algorithm to calculate weighted graph**
+    List<node_data> longWay = ga.shortestPath(ag.getSrcNode(), way); **//using dijkstra algorithm to calculate weighted graph**
 
-        if (longWay.size() > counter) {
+    if (longWay.size() > counter) {
 
-a = longWay.get(counter).getKey(); **// get the next node of the list towards the destination**
+    a = longWay.get(counter).getKey(); **// get the next node of the list towards the destination**
 
-else {
+    else {
           
-  ag.setNextNode(poke.get_edge().getSrc()); **//if the agent came from the wrong end of an edge to eat the pokemon, go to the source of that edge**
+   ag.setNextNode(poke.get_edge().getSrc()); **//if the agent came from the wrong end of an edge to eat the pokemon, go to the source of that edge**
           
   return poke.get_edge().getSrc();
         }
