@@ -13,4 +13,4 @@ answer : You can try to think and write even better algorithm that get more poke
 
 What will happen to me if i start the game?
 
-answer : You will get addict, so the aouthor advice is to not play this more than 3 hours per day 👯 
+answer : You will get addicted, so the aouthor advice is to not play this more than 3 hours per day 👯 
