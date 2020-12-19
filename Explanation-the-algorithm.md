@@ -13,15 +13,15 @@ way = poke.getValue()*100 / ga.shortestPathDist(src, poke.get_edge().getDest());
     if (poke1.isOnMe(poke1) == false) {
  **//check in no agent is headed to this pokemon**
 
-way1 = poke.getValue() * 100 / ga.shortestPathDist(src, poke1.get_edge().getDest());
+    way1 = poke.getValue() * 100 / ga.shortestPathDist(src, poke1.get_edge().getDest());
 
-if (way1 > way) { way=way1; **// if it better to go to another pokemon,change destination to that pokemon**
+    if (way1 > way) { way=way1; **// if it better to go to another pokemon,change destination to that pokemon**
 
 remmember poke1 as poke;
 
-}//close if
-} // close for
-return poke;  }
+    }//close if
+     } // close for
+     return poke;  }
 
 *****************************
 
