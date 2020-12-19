@@ -16,7 +16,7 @@ all agents start with speed of 1, and get as much as speed 5.
 
 
 
-![WhatsApp Image 2020-12-14 at 18 22 37](https://user-images.githubusercontent.com/73074680/102109393-a9a42980-3e3c-11eb-92d4-3db4f89f9a60.png)
+![WhatsApp Image 2020-12-19 at 20 18 54](https://user-images.githubusercontent.com/73074680/102696521-b6a78b00-4237-11eb-9b74-654a60a40fcc.jpeg)
 
 
 
