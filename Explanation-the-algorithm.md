@@ -6,7 +6,7 @@
 
 **// calculate the ratio between the pokemons value to the length of the way the agent must go to him**
 
-way = poke.getValue()*100 / ga.shortestPathDist(src, poke.get_edge().getDest()); 
+    way = poke.getValue()*100 / ga.shortestPathDist(src, poke.get_edge().getDest()); 
 
     for(CL_Pokemon poke1 : ffs) {
 
@@ -45,9 +45,9 @@ remmember poke1 as poke;
           
 **//if the agent came from the wrong end of an edge to eat the pokemon, go to the source of that edge**
 
-   ag.setNextNode(poke.get_edge().getSrc()); 
+    ag.setNextNode(poke.get_edge().getSrc()); 
           
-  return poke.get_edge().getSrc();
+    return poke.get_edge().getSrc();
         }
     }
 
