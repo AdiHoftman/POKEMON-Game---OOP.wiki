@@ -1,1 +1,1 @@
-### Explanation about the smart algorithm to collect
+## Explanation about the smart algorithm to collect
