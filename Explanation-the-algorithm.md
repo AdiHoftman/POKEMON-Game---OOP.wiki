@@ -26,6 +26,7 @@
 *****************************
 
 ## Explanation about what road should the agent go:
+in every run the agent need to know only the next node he headed for
 
     private static int goToPokemon(CL_Pokemon poke, directed_weighted_graph gg, int counter, CL_Agent ag) {
 
