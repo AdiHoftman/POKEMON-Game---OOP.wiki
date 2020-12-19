@@ -8,9 +8,9 @@ private static CL_Pokemon WhichPokeToGo2(List<CL_Pokemon> ffs,  directed_weighte
 
 way = poke.getValue()*100 / ga.shortestPathDist(src, poke.get_edge().getDest()); 
 
-for(CL_Pokemon poke1 : ffs) {
+    for(CL_Pokemon poke1 : ffs) {
 
-if (poke1.isOnMe(poke1) == false) {
+    if (poke1.isOnMe(poke1) == false) {
  **//check in no agent is headed to this pokemon**
 
 way1 = poke.getValue() * 100 / ga.shortestPathDist(src, poke1.get_edge().getDest());
