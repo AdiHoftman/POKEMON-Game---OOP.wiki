@@ -17,7 +17,7 @@
 
     if (way1 > way) { way=way1; **// if it better to go to another pokemon,change destination to that pokemon**
 
-remmember poke1 as poke;
+**//remmember poke1 as poke**
 
     }//close if
     } // close for
