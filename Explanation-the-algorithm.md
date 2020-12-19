@@ -10,18 +10,17 @@ so if you catch more at the begining of the game, you will get faster and faster
 
 ## At first we located every agent near the pokemons with most value, by doing it in the init of the game  
 
+   for(CL_Pokemon poke : Pokemon_List){
+       
+      //check the most value pokemon
 
-  for(CL_Pokemon poke : Pokemon_List){
+      if (poke.getValue() > b) {
 
-**//check the most value pokemon**
+          b = poke.getValue();
 
-                    if (poke.getValue() > b) {
-
-                        b = poke.getValue();
-
-                        k = poke;
-                    }
-                }
+           k = poke;
+       }
+    }
 
 **//locate the agent near that pokemon, and remove that pokemon from the list so every agent will located at different place.**
 
