@@ -23,18 +23,13 @@ At first we located every agent near the pokemons with most value, by doing it i
                     }
                 }
 
-**//locate the agent near that pokemon.**
+**//locate the agent near that pokemon, and remove that pokemon from the list so every agent will located at different place.**
 
                 int nn = k.get_edge().getDest();
 
-                if (k.getType() < 0) {
-
-                    nn = k.get_edge().getSrc();
-                }
-
                 game.addAgent(nn);
 
-                cl_fs.remove(k);
+                Pokemon_List.remove(k);
 
             }
 
