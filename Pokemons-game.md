@@ -28,3 +28,7 @@ Each pokemon the agents catch granted him an amount equals to the pokemon value 
 The algorithm work by calculate the 2 pokemons with the most value, and between them calculate the shortest path to them with dijkstra algorithm and return the pokemon with less way to travel to him.
 
 #Players in the game
+
+![pacman1](https://user-images.githubusercontent.com/73074680/102709860-e3e74e00-42b6-11eb-850d-32426b6bacda.png) - value [0,5]
+
+
