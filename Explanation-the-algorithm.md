@@ -10,11 +10,11 @@ so if you catch more at the begining of the game, you will get faster and faster
 
 ## At first we located every agent near the pokemons with most value, by doing it in the init of the game  
 
-   for(CL_Pokemon poke : Pokemon_List){
+    for (CL_Pokemon poke : Pokemon_List){
        
       //check the most value pokemon
 
-      if (poke.getValue() > b) {
+       if (poke.getValue() > b) {
 
           b = poke.getValue();
 
@@ -22,7 +22,7 @@ so if you catch more at the begining of the game, you will get faster and faster
        }
     }
 
-**//locate the agent near that pokemon, and remove that pokemon from the list so every agent will located at different place.**
+    //locate the agent near that pokemon, and remove that pokemon from the list so every agent will located at different place.
 
                 int nn = k.get_edge().getDest();
 
@@ -30,29 +30,29 @@ so if you catch more at the begining of the game, you will get faster and faster
 
                 Pokemon_List.remove(k);
 
-            }
 ## which pokemon the agent should go, based on ratio of (value / way) 
 
-   private static CL_Pokemon WhichPokeToGo2(List<CL_Pokemon> ffs,  directed_weighted_graph gg, int src) {
+    private static CL_Pokemon WhichPokeToGo2(List<CL_Pokemon> ffs,  directed_weighted_graph gg, int src) {
 
-**// calculate the ratio between the pokemons value to the length of the way the agent must go to him**
+      //calculate the ratio between the pokemons value to the length of the way the agent must go to him
 
-    way = poke.getValue()*100 / ga.shortestPathDist(src, poke.get_edge().getDest()); 
+      way = poke.getValue()*100 / ga.shortestPathDist(src, poke.get_edge().getDest()); 
 
-    for(CL_Pokemon poke1 : ffs) {
+      for(CL_Pokemon poke1 : ffs) {
 
-    if (poke1.isOnMe(poke1) == false) {
- **//check in no agent is headed to this pokemon**
+         if (poke1.isOnMe(poke1) == false) {
+         //check in no agent is headed to this pokemon
 
-    way1 = poke.getValue() * 100 / ga.shortestPathDist(src, poke1.get_edge().getDest());
+           way1 = poke.getValue() * 100 / ga.shortestPathDist(src, poke1.get_edge().getDest());
 
-    if (way1 > way) { way=way1; **// if it better to go to another pokemon,change destination to that pokemon**
+           if (way1 > way) { way=way1;} // if it better to go to another pokemon,change destination to that pokemon
 
-**//remmember poke1 as poke**
+             //remmember poke1 as poke
 
-    }//close if
-    } // close for
-    return poke;  }
+         }//close if
+      } // close for
+      return poke;
+    }
 
 *****************************
 
@@ -61,26 +61,26 @@ in every run the agent need to know only the next node he headed for
 
     private static int goToPokemon(CL_Pokemon poke, directed_weighted_graph gg, int counter, CL_Agent ag) {
 
-    int way = poke.get_edge().getDest();
+      int way = poke.get_edge().getDest();
 
-**//using dijkstra algorithm to calculate weighted graph**
+      //using dijkstra algorithm to calculate weighted graph
 
-    List<node_data> longWay = ga.shortestPath(ag.getSrcNode(), way); 
+      List<node_data> longWay = ga.shortestPath(ag.getSrcNode(), way); 
 
-    if (longWay.size() > counter) {
+      if (longWay.size() > counter) {
 
-    a = longWay.get(counter).getKey(); 
+        a = longWay.get(counter).getKey(); 
 
-**// get the next node of the list towards the destination**
+        // get the next node of the list towards the destination
 
-    else {
+      else {
           
-**//if the agent came from the wrong end of an edge to eat the pokemon, go to the source of that edge**
+        //if the agent came from the wrong end of an edge to eat the pokemon, go to the source of that edge
 
-    ag.setNextNode(poke.get_edge().getSrc()); 
+      ag.setNextNode(poke.get_edge().getSrc()); 
           
-    return poke.get_edge().getSrc();
-        }
+      return poke.get_edge().getSrc();
+      }
     }
 
 
