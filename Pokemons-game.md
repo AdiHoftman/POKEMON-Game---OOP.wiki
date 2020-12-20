@@ -2,7 +2,7 @@
 
 [2. Purpose](https://github.com/AdiHoftman/Ex2/wiki/Pokemons-game#purpose)
 
-[3. Players in the game](https://github.com/AdiHoftman/Ex2/wiki/Pokemons-game/_edit#players-in-the-game)
+[3. Players in the game](https://github.com/AdiHoftman/Ex2/wiki/Pokemons-game#players-in-the-game)
 
 
 # What is the "Pokemons Game"?
