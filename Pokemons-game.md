@@ -26,6 +26,9 @@ The purpose of the "pokemons game" it to try and catch as many pokemon as u can 
 Each pokemon the agents catch granted him an amount equals to the pokemon value and a better score to a sum amount for all the agents has catches.
 The algorithm work by calculate the 2 pokemons with the most value, and between them calculate the shortest path to them with dijkstra algorithm and return the pokemon with less way to travel to him.
 
+*****************************
+
+
 # Players in the game 
 
 ![poke](https://user-images.githubusercontent.com/73074680/102710011-fb730680-42b7-11eb-90a3-43ddf1722be2.png)
